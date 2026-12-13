@@ -6,7 +6,7 @@ nav:
   - Ficheros YML explicados: ficheros-yml.md
 
 theme:
-  name: moonstone
+  name: readthedocs
 
 plugins:
   - search
