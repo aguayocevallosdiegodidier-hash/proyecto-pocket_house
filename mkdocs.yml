@@ -1,5 +1,6 @@
 site_name: Documentació del Projecte
 site_url: https://aguayocevallosdiegodidier-hash.github.io/proyecto-pocket_house/
+
 nav:
   - Inicio: index.md
   - Autor: autor.md
@@ -19,3 +20,4 @@ plugins:
   - blogging
   - pdf-export
   - mermaid2
+use_directory_urls: false

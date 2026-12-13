@@ -24,6 +24,7 @@ Este proyecto prometerá ser siempre un lugar a donde ir, con un buen revicio, h
 ## *Imagenes iniciales de la página*
 
 <img src="img/con chat.png" alt="Con chat" width="960" height="">
+
 (Imagen de la página con el chat abierto)
 
 <img src="img/sin chat.jpg" alt="Con chat" width="960" height="">
