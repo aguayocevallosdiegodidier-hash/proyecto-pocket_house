@@ -4,7 +4,8 @@ site_url: https://aguayocevallosdiegodidier-hash.github.io/proyecto-pocket_house
 nav:
   - Inicio: index.md
   - Autor: autor.md
-  - Ficheros YML explicados: ficheros-yml.md
+  - Ficheros YML: ficheros-yml.md
+  - Docker: docker.md
 
 theme:
   name: readthedocs
@@ -18,6 +19,10 @@ plugins:
   - glightbox
   - macros
   - blogging
-  - pdf-export
+  - pdf-export:
+      verbose: true
+      media_type: print
+      enabled_if_env: ENABLE_PDF_EXPORT
+      combined: true
   - mermaid2
 use_directory_urls: false

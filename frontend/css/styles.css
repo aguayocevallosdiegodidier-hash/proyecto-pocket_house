@@ -17,22 +17,18 @@ h1 {
   font-style: italic;
   text-decoration: underline;
 }
-
 h2 {
   color: #ffffff;
 }
-
 p {
   color: #ffffff;
   font-family: Georgia, serif;
   font-size: 1.5rem;
 }
-
 li {
   color: #ffffff;
   font-family: Georgia, serif;
 }
-
 /* ==========================================================
    3. CABECERA Y NAVEGACIÓN
    ========================================================== */
@@ -43,7 +39,6 @@ header {
   padding: 0 3rem;
   background-color: #222;          /* negro suave de tu imagen */
 }
-
 nav ul {
   display: flex;
   gap: 1rem;
@@ -51,17 +46,6 @@ nav ul {
   padding: 0;
   list-style: none;
 }
-
-.boton {
-  padding: 0.2rem 1rem;
-  border-radius: 800px;            /* forma de píldora */
-  background: #fff;
-  color: #000;
-  font-size: 1.5rem;
-  font-style: italic;
-  text-decoration: none;           /* quita el subrayado */
-}
-
 /* ==========================================================
    4. IMÁGENES
    ========================================================== */
@@ -72,7 +56,6 @@ nav ul {
   object-fit: cover;               /* recorta sin deformar */
   object-position: center;
 }
-
 .foto {
   margin: auto;
   height: 50vh;
@@ -85,7 +68,6 @@ nav ul {
   border-radius: 10px;
   margin: 0 auto;
 }
-
 /* ==========================================================
    5. SECCIONES
    ========================================================== */
@@ -96,7 +78,6 @@ section {
   border-radius: 30px;
   background-color: #222;
 }
-
 /* ==========================================================
    6. FORMULARIOS
    ========================================================== */
@@ -105,14 +86,23 @@ label {
   margin: 0.7rem 0;
   color: #ffffff;
 }
-
 input,
 select,
-button {
+.button {
   max-width: 100%;
   font: inherit;
+  border-radius: 800px;            /* forma de píldora */
+  text-decoration: none;           /* quita el subrayado */
 }
-
+.boton {
+  padding: 0.2rem 1rem;
+  border-radius: 800px;            /* forma de píldora */
+  background: #fff;
+  color: #000;
+  font-size: 1.5rem;
+  font-style: italic;
+  text-decoration: none;           /* quita el subrayado */
+}
 /* ==========================================================
    7. ASISTENTE
    ========================================================== */
@@ -122,14 +112,12 @@ button {
   padding: 0.5rem;
   border: 1px solid #aaa;
 }
-
 /* ==========================================================
    8. TABLAS
    ========================================================== */
 table {
   border-collapse: collapse;
 }
-
 th,
 td {
   padding: 0.4rem;

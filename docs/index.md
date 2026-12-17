@@ -1,10 +1,17 @@
 # *Pocket House*
 
-## *Oración característica*
+"La necesidad de un *refugio* es obligatoria, la **compañia** es indispensable, y pocket house brinda ***refugio+compañia***, lo que es igual a `paz mental`".
 
-La necesidad de un *refugio* es indispensable, la **compañia** es obligatoria, y pocket  houes brinda ***refugio+compañia***, lo que es igual a `paz mental`.
+Este proyecto prometerá ser siempre un lugar a donde ir, con un buen revicio, hospitalidad y sobre tdo con una gran variedad de habitaciones a un precio accesible.
 
-Este proyecto prometerá ser siempre un lugar a donde ir, con un buen revicio, hospitalidad y sobre tdo con una gran variedad de habitaciones
+## *Imagenes iniciales de la página*
+
+<img src="img/con chat.png" alt="Con chat" width="960" height="">
+
+(Imagen de la página con el chat abierto)
+
+<img src="img/sin chat.jpg" alt="Con chat" width="960" height="">
+(Imagen de la página con el chat cerrado)
 
 ## *Lista de servicios disponibles*
 
@@ -20,15 +27,6 @@ Este proyecto prometerá ser siempre un lugar a donde ir, con un buen revicio, h
 4. Habitación extendida de 12 (D)
 5. Habitación de fiestas (E)
 6. Habitación de reproductor (F)
-
-## *Imagenes iniciales de la página*
-
-<img src="img/con chat.png" alt="Con chat" width="960" height="">
-
-(Imagen de la página con el chat abierto)
-
-<img src="img/sin chat.jpg" alt="Con chat" width="960" height="">
-(Imagen de la página con el chat cerrado)
 
 ## *Contactos*
 
